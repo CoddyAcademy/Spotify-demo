@@ -1,0 +1,33 @@
+.header{
+    &__wrapper{
+        display: flex;
+        justify-content: space-between;
+        height: 140px;
+        align-items: center;
+        &__logo{
+            &__link{
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                &_text{
+                    font-size: 25px;
+                    color: white;
+                }
+            }
+        }
+        &__ul{
+            display: flex;
+            gap: 20px;
+            &__li{
+                &_link{
+                    font-size: 20px;
+                    color: white;
+
+                    &:hover{
+                        color: gray;
+                    }
+                }
+            }
+        }
+    }
+}
